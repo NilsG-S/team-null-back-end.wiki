@@ -20,9 +20,10 @@
 
 ## Patient Records
 
-POST changes to patient record
-GET patient record by appointment id
-GET all patient records for patient
+| Method        | Endpoint        | Verb | Description                                |
+|---------------|-----------------|------|--------------------------------------------|
+| modifyRecord  | `/records/:uid` | PUT  | Modifies an existing record                |
+| getRecordById | `/records/:uid` | GET  | Gets the record for a specific appointment |
 
 ## Reports
 
