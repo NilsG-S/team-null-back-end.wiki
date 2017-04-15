@@ -25,10 +25,14 @@
 | modifyRecord  | `/records/:uid` | PUT  | Modifies an existing record                |
 | getRecordById | `/records/:uid` | GET  | Gets the record for a specific appointment |
 
+Note: There is no API for record creation because the system should create them at the same time as the appointment.
+
 ## Reports
 
-GET all daily reports
-GET all monthly reports
+| Method               | Endpoint           | Verb | Description              |
+|----------------------|--------------------|------|--------------------------|
+| getAllDailyReports   | `/reports/daily`   | GET  | Gets all daily reports   |
+| getAllMonthlyReports | `/reports/monthly` | GET  | Gets all monthly reports |
 
 ## Employees
 
