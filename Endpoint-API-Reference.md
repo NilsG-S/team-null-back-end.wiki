@@ -42,5 +42,7 @@ Note: There is no API for record creation because the system should create them 
 
 ## Payments
 
-GET payment by invoice number
-POST changes to payment
+| Method         | Endpoint         | Verb | Description                               |
+|----------------|------------------|------|-------------------------------------------|
+| getPaymentById | `/payments/:uid` | GET  | Gets a specific payment by invoice number |
+| modifyPayment  | `/payments/:uid` | PUT  | Modifies an existing appointment          |
