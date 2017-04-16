@@ -36,9 +36,9 @@ Note: There is no API for record creation because the system should create them 
 
 ## Employees
 
-| Method        | Endpoint   | Verb | Description      |
-|---------------|------------|------|------------------|
-| getAllDoctors | `/doctors` | GET  | Gets all doctors |
+| Method        | Endpoint             | Verb | Description      |
+|---------------|----------------------|------|------------------|
+| getAllDoctors | `/employees/doctors` | GET  | Gets all doctors |
 
 ## Payments
 
