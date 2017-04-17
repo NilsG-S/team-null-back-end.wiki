@@ -66,11 +66,11 @@ STATUS 204
 
 **Request:**
 
-None, just the UID in the endpoint.
+None, just the month in the endpoint.
 
 **Response:**
 
-STATUS 200 - An array with all appointments by patient.
+STATUS 200 - An array with all uncompleted appointments for the month.
 
 ```json
 [
@@ -95,11 +95,11 @@ STATUS 200 - An array with all appointments by patient.
 
 **Request:**
 
-None, just the month in the endpoint.
+None, just the UID in the endpoint.
 
 **Response:**
 
-STATUS 200 - An array with all uncompleted appointments.
+STATUS 200 - An array with all appointments by patient.
 
 ```json
 [
