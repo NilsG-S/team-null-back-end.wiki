@@ -24,7 +24,7 @@
 
 **Response:**
 
-STATUS 201 - New appointment UID in the location header
+STATUS 201 - New appointment UID in the Location header
 
 ### modifyApp
 
@@ -61,6 +61,122 @@ None, just the UID in the endpoint.
 **Response:**
 
 STATUS 204
+
+### getUncompApps
+
+**Request:**
+
+None, just the UID in the endpoint.
+
+**Response:**
+
+STATUS 200 - An array with all appointments by patient.
+
+```json
+[
+    {
+        "appointment_id": number,
+        "employee_id": number,
+        "patient_id": number,
+        "date_time": Date,
+        "completed": number,
+    },
+    {
+        "appointment_id": number,
+        "employee_id": number,
+        "patient_id": number,
+        "date_time": Date,
+        "completed": number,
+    },
+]
+```
+
+### getAppsByPatient
+
+**Request:**
+
+None, just the month in the endpoint.
+
+**Response:**
+
+STATUS 200 - An array with all uncompleted appointments.
+
+```json
+[
+    {
+        "appointment_id": number,
+        "employee_id": number,
+        "patient_id": number,
+        "date_time": Date,
+        "completed": number,
+    },
+    {
+        "appointment_id": number,
+        "employee_id": number,
+        "patient_id": number,
+        "date_time": Date,
+        "completed": number,
+    },
+]
+```
+
+### getUncompAppsByPatient
+
+**Request:**
+
+None, just the month and UID in the endpoint.
+
+**Response:**
+
+STATUS 200 - An array with all uncompleted appointments by patient.
+
+```json
+[
+    {
+        "appointment_id": number,
+        "employee_id": number,
+        "patient_id": number,
+        "date_time": Date,
+        "completed": number,
+    },
+    {
+        "appointment_id": number,
+        "employee_id": number,
+        "patient_id": number,
+        "date_time": Date,
+        "completed": number,
+    },
+]
+```
+
+### getUncompAppsByDoctor
+
+**Request:**
+
+None, just the month and UID in the endpoint.
+
+**Response:**
+
+STATUS 200 - An array with all uncompleted appointments by doctor.
+
+```json
+[
+    {
+        "appointment_id": number,
+        "employee_id": number,
+        "patient_id": number,
+        "date_time": Date,
+        "completed": number,
+    },
+    {
+        "appointment_id": number,
+        "employee_id": number,
+        "patient_id": number,
+        "date_time": Date,
+        "completed": number,
+    },
+]
+```
 
 ## Patients
 
