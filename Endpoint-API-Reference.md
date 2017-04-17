@@ -10,6 +10,58 @@
 | getUncompAppsByPatient | `/appointments/patient/uncompleted/:uid/:month` | GET    | Gets all uncompleted appointments for a given patient and month |
 | getUncompAppsByDoctor  | `/appointments/doctor/uncompleted/:uid/:month`  | GET    | Gets all uncompleted appointments for a given doctor and month  |
 
+### createApp
+
+**Request:**
+
+```json
+{
+    "employee_id": number,
+    "patient_id": number,
+    "date_time": Date,
+}
+```
+
+**Response:**
+
+STATUS 201 - New appointment UID in the location header
+
+### modifyApp
+
+**Request:**
+
+```json
+{
+    "employee_id": number,
+    "patient_id": number,
+    "date_time": Date,
+    "completed": number,
+}
+```
+
+**Response:**
+
+STATUS 200 - The updated object.
+
+```json
+{
+    "employee_id": number,
+    "patient_id": number,
+    "date_time": Date,
+    "completed": number,
+}
+```
+
+### deleteApp
+
+**Request:**
+
+None, just the UID in the endpoint.
+
+**Response:**
+
+STATUS 204
+
 ## Patients
 
 | Method         | Endpoint         | Verb | Description             |
