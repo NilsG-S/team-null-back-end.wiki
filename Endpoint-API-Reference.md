@@ -75,14 +75,14 @@ STATUS 200 - An array with all uncompleted appointments for the month.
 ```json
 [
     {
-        "appointment_id": number,
+        "id": number,
         "employee_id": number,
         "patient_id": number,
         "date_time": Date,
         "completed": number,
     },
     {
-        "appointment_id": number,
+        "id": number,
         "employee_id": number,
         "patient_id": number,
         "date_time": Date,
@@ -104,14 +104,14 @@ STATUS 200 - An array with all appointments by patient.
 ```json
 [
     {
-        "appointment_id": number,
+        "id": number,
         "employee_id": number,
         "patient_id": number,
         "date_time": Date,
         "completed": number,
     },
     {
-        "appointment_id": number,
+        "id": number,
         "employee_id": number,
         "patient_id": number,
         "date_time": Date,
@@ -133,14 +133,14 @@ STATUS 200 - An array with all uncompleted appointments by patient.
 ```json
 [
     {
-        "appointment_id": number,
+        "id": number,
         "employee_id": number,
         "patient_id": number,
         "date_time": Date,
         "completed": number,
     },
     {
-        "appointment_id": number,
+        "id": number,
         "employee_id": number,
         "patient_id": number,
         "date_time": Date,
@@ -162,14 +162,14 @@ STATUS 200 - An array with all uncompleted appointments by doctor.
 ```json
 [
     {
-        "appointment_id": number,
+        "id": number,
         "employee_id": number,
         "patient_id": number,
         "date_time": Date,
         "completed": number,
     },
     {
-        "appointment_id": number,
+        "id": number,
         "employee_id": number,
         "patient_id": number,
         "date_time": Date,
