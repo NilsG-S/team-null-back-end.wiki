@@ -71,7 +71,7 @@ None, just the UID in the endpoint.
 
 **Response:**
 
-STATUS 200 - The report associated with the UID.
+STATUS 200 - The patient associated with the UID.
 
 ```json
 {
