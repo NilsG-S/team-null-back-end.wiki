@@ -47,6 +47,7 @@ STATUS 200 - The updated object.
 
 ```json
 {
+    "id": number,
     "employee_id": number,
     "patient_id": number,
     "date_time": Date,
