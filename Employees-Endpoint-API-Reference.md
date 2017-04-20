@@ -19,14 +19,14 @@ STATUS 200 - An array with all doctors.
 ```json
 [
     {
-        "employee_id": number,
+        "id": number,
         "last_name": String,
         "first_name": String,
         "type": number,
         "associated_id": number,
     },
     {
-        "employee_id": number,
+        "id": number,
         "last_name": String,
         "first_name": String,
         "type": number,

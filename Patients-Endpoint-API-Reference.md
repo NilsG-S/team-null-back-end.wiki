@@ -41,7 +41,7 @@ STATUS 200 - An array with all patients.
 ```json
 [
     {
-        "patient_id": number,
+        "id": number,
         "last_name": String,
         "first_name": String,
         "address": String,
@@ -51,7 +51,7 @@ STATUS 200 - An array with all patients.
         "insurance_provider": String,
     },
     {
-        "patient_id": number,
+        "id": number,
         "last_name": String,
         "first_name": String,
         "address": String,
@@ -75,7 +75,7 @@ STATUS 200 - The patient associated with the UID.
 
 ```json
 {
-    "patient_id": number,
+    "id": number,
     "last_name": String,
     "first_name": String,
     "address": String,

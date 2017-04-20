@@ -18,7 +18,7 @@ Note: There is no API for record creation because the system should create them 
     "weight": number,
     "height": number,
     "blood_pressure": number,
-    "visit_reason": String,
+    "reason": String,
     "treatment_content": String,
     "prescription": String,
 }
@@ -34,7 +34,7 @@ STATUS 200 - The updated record.
     "weight": number,
     "height": number,
     "blood_pressure": number,
-    "visit_reason": String,
+    "reason": String,
     "treatment_content": String,
     "prescription": String,
 }
@@ -52,13 +52,12 @@ STATUS 200 - The record associated with the UID.
 
 ```json
 {
-    "patient_id": number,
-    "last_name": String,
-    "first_name": String,
-    "address": String,
-    "phone_number": String,
-    "email": String,
-    "ssn": String,
-    "insurance_provider": String,
+    "appointment_id": number,
+    "weight": number,
+    "height": number,
+    "blood_pressure": number,
+    "reason": String,
+    "treatment_content": String,
+    "prescription": String,
 }
 ```

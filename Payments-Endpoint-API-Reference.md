@@ -19,9 +19,10 @@ STATUS 200 - The payment associated with the UID.
 
 ```json
 {
-    "invoice_number": number,
+    "id": number,
+    "appointment_id": number,
     "amount": number,
-    "payment_method": number,
+    "method": number,
     "type": number,
     "date_paid": DateTime,
     "reference_number": number,
@@ -48,9 +49,10 @@ STATUS 200 - The updated payment.
 
 ```json
 {
-    "invoice_number": number,
+    "id": number,
+    "appointment_id": number,
     "amount": number,
-    "payment_method": number,
+    "method": number,
     "type": number,
     "date_paid": DateTime,
     "reference_number": number,
