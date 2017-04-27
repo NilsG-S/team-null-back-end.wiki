@@ -1,11 +1,11 @@
 # Payments
 
-| Method          | Endpoint                                 | Verb | Description                               |
-|-----------------|------------------------------------------|------|-------------------------------------------|
-| getPaymentById  | `/payments/:uid`                         | GET  | Gets a specific payment by invoice number |
-| getPaymentByApp | `/payments/appointment/:appointment_uid` | GET  | Gets a specific payment by appointment ID |
-| modifyCopay     | `/payments/copay/:appointment_uid`       | PUT  | Modifies an existing appointment          |
-| modifyInvoice   | `/payments/invoice/:appointment_uid`     | PUT  | Modifies an existing appointment          |
+| Method         | Endpoint                                 | Verb | Description                               |
+|----------------|------------------------------------------|------|-------------------------------------------|
+| getPaymentById | `/payments/:uid`                         | GET  | Gets a specific payment by invoice number |
+| getCopayByApp  | `/payments/appointment/:appointment_uid` | GET  | Gets a specific copay by appointment ID   |
+| modifyCopay    | `/payments/copay/:appointment_uid`       | PUT  | Modifies an existing appointment          |
+| modifyInvoice  | `/payments/invoice/:appointment_uid`     | PUT  | Modifies an existing appointment          |
 
 ## More Info
 
@@ -31,7 +31,7 @@ STATUS 200 - The payment associated with the UID.
 }
 ```
 
-### getPaymentByApp
+### getCopayByApp
 
 **Request:**
 
@@ -39,7 +39,7 @@ None, just the appointment ID in the endpoint.
 
 **Response:**
 
-STATUS 200 - The payment associated with the appointment ID.
+STATUS 200 - The copay payment associated with the appointment ID.
 
 ```json
 {
