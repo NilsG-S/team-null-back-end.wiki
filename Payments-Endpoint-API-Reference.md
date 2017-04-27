@@ -4,7 +4,8 @@
 |-----------------|------------------------------|------|-------------------------------------------|
 | getPaymentById  | `/payments/:uid`             | GET  | Gets a specific payment by invoice number |
 | getPaymentByApp | `/payments/appointment/:uid` | GET  | Gets a specific payment by appointment ID |
-| modifyPayment   | `/payments/:uid`             | PUT  | Modifies an existing appointment          |
+| modifyCopay     | `/payments/copay/:uid`     | PUT  | Modifies an existing appointment          |
+| modifyInvoice   | `/payments/invoice/:uid`     | PUT  | Modifies an existing appointment          |
 
 ## More Info
 
@@ -52,17 +53,39 @@ STATUS 200 - The payment associated with the appointment ID.
 }
 ```
 
-### modifyPayment
+### modifyCopay
 
 **Request:**
 
 ```json
 {
-    "amount": number,
     "payment_method": number,
+}
+```
+
+**Response:**
+
+STATUS 200 - The updated payment.
+
+```json
+{
+    "id": number,
+    "appointment_id": number,
+    "amount": number,
+    "method": number,
     "type": number,
     "date_paid": DateTime,
     "reference_number": number,
+}
+```
+
+### modifyInvoice
+
+**Request:**
+
+```json
+{
+    "payment_method": number,
 }
 ```
 
