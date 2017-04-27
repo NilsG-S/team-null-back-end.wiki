@@ -4,7 +4,7 @@
 |-----------------|------------------------------|------|-------------------------------------------|
 | getPaymentById  | `/payments/:uid`             | GET  | Gets a specific payment by invoice number |
 | getPaymentByApp | `/payments/appointment/:uid` | GET  | Gets a specific payment by appointment ID |
-| modifyCopay     | `/payments/copay/:uid`     | PUT  | Modifies an existing appointment          |
+| modifyCopay     | `/payments/copay/:uid`       | PUT  | Modifies an existing appointment          |
 | modifyInvoice   | `/payments/invoice/:uid`     | PUT  | Modifies an existing appointment          |
 
 ## More Info
@@ -59,7 +59,7 @@ STATUS 200 - The payment associated with the appointment ID.
 
 ```json
 {
-    "payment_method": number,
+    "method": number,
 }
 ```
 
@@ -85,7 +85,7 @@ STATUS 200 - The updated payment.
 
 ```json
 {
-    "payment_method": number,
+    "method": number,
 }
 ```
 
