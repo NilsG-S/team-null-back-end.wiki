@@ -1,9 +1,10 @@
 # Payments
 
-| Method         | Endpoint         | Verb | Description                               |
-|----------------|------------------|------|-------------------------------------------|
-| getPaymentById | `/payments/:uid` | GET  | Gets a specific payment by invoice number |
-| modifyPayment  | `/payments/:uid` | PUT  | Modifies an existing appointment          |
+| Method          | Endpoint                     | Verb | Description                               |
+|-----------------|------------------------------|------|-------------------------------------------|
+| getPaymentById  | `/payments/:uid`             | GET  | Gets a specific payment by invoice number |
+| getPaymentByApp | `/payments/appointment/:uid` | GET  | Gets a specific payment by appointment ID |
+| modifyPayment   | `/payments/:uid`             | PUT  | Modifies an existing appointment          |
 
 ## More Info
 
@@ -16,6 +17,28 @@ None, just the UID in the endpoint.
 **Response:**
 
 STATUS 200 - The payment associated with the UID.
+
+```json
+{
+    "id": number,
+    "appointment_id": number,
+    "amount": number,
+    "method": number,
+    "type": number,
+    "date_paid": DateTime,
+    "reference_number": number,
+}
+```
+
+### getPaymentByApp
+
+**Request:**
+
+None, just the appointment ID in the endpoint.
+
+**Response:**
+
+STATUS 200 - The payment associated with the appointment ID.
 
 ```json
 {
