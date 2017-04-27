@@ -1,11 +1,11 @@
 # Payments
 
-| Method          | Endpoint                     | Verb | Description                               |
-|-----------------|------------------------------|------|-------------------------------------------|
-| getPaymentById  | `/payments/:uid`             | GET  | Gets a specific payment by invoice number |
-| getPaymentByApp | `/payments/appointment/:uid` | GET  | Gets a specific payment by appointment ID |
-| modifyCopay     | `/payments/copay/:uid`       | PUT  | Modifies an existing appointment          |
-| modifyInvoice   | `/payments/invoice/:uid`     | PUT  | Modifies an existing appointment          |
+| Method          | Endpoint                                 | Verb | Description                               |
+|-----------------|------------------------------------------|------|-------------------------------------------|
+| getPaymentById  | `/payments/:uid`                         | GET  | Gets a specific payment by invoice number |
+| getPaymentByApp | `/payments/appointment/:appointment_uid` | GET  | Gets a specific payment by appointment ID |
+| modifyCopay     | `/payments/copay/:appointment_uid`       | PUT  | Modifies an existing appointment          |
+| modifyInvoice   | `/payments/invoice/:appointment_uid`     | PUT  | Modifies an existing appointment          |
 
 ## More Info
 
