@@ -5,7 +5,7 @@
 | getPaymentById | `/payments/:uid`                         | GET  | Gets a specific payment by invoice number |
 | getCopayByApp  | `/payments/appointment/:appointment_uid` | GET  | Gets a specific copay by appointment ID   |
 | modifyCopay    | `/payments/copay/:appointment_uid`       | PUT  | Modifies an existing copay payment        |
-| modifyInvoice  | `/payments/invoice/:appointment_uid`     | PUT  | Modifies an existing invoice payment      |
+| modifyPaymentById| `/payments/invoice/:uid`     | PUT  | Modifies an existing payment      |
 
 ## More Info
 
@@ -79,7 +79,7 @@ STATUS 200 - The updated payment.
 }
 ```
 
-### modifyInvoice
+### modifyPaymentById
 
 **Request:**
 
