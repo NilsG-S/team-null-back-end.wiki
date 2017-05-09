@@ -32,7 +32,3 @@ STATUS 200 (SUCCESS) - The employee associated with the id.
 ```
 
 STATUS 401 (ERROR)
-
-```json
-{},
-```
